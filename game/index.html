@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Court — Duel of the Four Courts</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="topbar">
+    <div class="brand">EMBER COURT <small>· DUEL OF THE FOUR COURTS</small></div>
+    <div class="turn-pill">TURN 1</div>
+    <div class="spacer"></div>
+    <div class="score-box">SCORE <b>0</b></div>
+  </div>
+  <div id="rival-row" class="fighter"></div>
+  <div id="middle">
+    <div id="log-panel">
+      <h3>DUEL LOG</h3>
+      <ul id="log"></ul>
+    </div>
+    <div id="centre">
+      <div id="combo-note"></div>
+      <div id="last-play"></div>
+    </div>
+    <div id="controls">
+      <button id="end-turn" type="button">END TURN ⏎</button>
+      <button id="to-title" type="button">← Title screen</button>
+      <div id="hint">Click a card or press 1–7 to play it.<br>Enter ends your turn.</div>
+    </div>
+  </div>
+  <div id="hand"></div>
+  <div id="you-row" class="fighter"></div>
+  <div id="confetti"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
